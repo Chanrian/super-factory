@@ -1,0 +1,22 @@
+{
+  "name": "super-factory",
+  "title": "超级工厂",
+  "description": "独立超级工厂系统。支持 Factory Planner 方案导入、全局管理、方案版本、建筑绑定和生产；按实际原料、电能及输出容量结算。",
+  "version": "1.0.2",
+  "author": "Chand; based on Magic Huts by Quezler",
+  "factorio_version": "2.1",
+  "quality_required": false,
+  "rail_bridges_required": false,
+  "space_travel_required": false,
+  "spoiling_required": false,
+  "freezing_required": false,
+  "segmented_units_required": false,
+  "expansion_shaders_required": false,
+  "dependencies": [
+    "base >= 2.1.24",
+    "factoryplanner >= 2.1.21",
+    "? space-age",
+    "(?) GUI_Unifyer",
+    "(?) FilterHelper >= 0.2.22"
+  ]
+}

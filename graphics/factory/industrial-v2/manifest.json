@@ -1,0 +1,114 @@
+{
+  "assets" : [
+    {
+      "anchor_px" : [
+        320,
+        448
+      ],
+      "body" : "small.png",
+      "canvas" : [
+        768,
+        832
+      ],
+      "footprint_rect_px" : [
+        64,
+        192,
+        576,
+        704
+      ],
+      "icon" : "icons/small.png",
+      "name" : "small",
+      "shadow" : "small-shadow.png",
+      "shift_tiles" : [
+        1,
+        -0.5
+      ],
+      "source" : "docs/images/超级工厂三档贴图/小型-8x8.png",
+      "source_crop_px" : [
+        41,
+        74,
+        1213,
+        1195
+      ],
+      "tiles" : [
+        8,
+        8
+      ]
+    },
+    {
+      "anchor_px" : [
+        448,
+        576
+      ],
+      "body" : "medium.png",
+      "canvas" : [
+        1024,
+        1088
+      ],
+      "footprint_rect_px" : [
+        64,
+        192,
+        832,
+        960
+      ],
+      "icon" : "icons/medium.png",
+      "name" : "medium",
+      "shadow" : "medium-shadow.png",
+      "shift_tiles" : [
+        1,
+        -0.5
+      ],
+      "source" : "docs/images/超级工厂三档贴图/中型-12x12.png",
+      "source_crop_px" : [
+        39,
+        36,
+        1218,
+        1228
+      ],
+      "tiles" : [
+        12,
+        12
+      ]
+    },
+    {
+      "anchor_px" : [
+        576,
+        704
+      ],
+      "body" : "large.png",
+      "canvas" : [
+        1280,
+        1344
+      ],
+      "footprint_rect_px" : [
+        64,
+        192,
+        1088,
+        1216
+      ],
+      "icon" : "icons/large.png",
+      "name" : "large",
+      "shadow" : "large-shadow.png",
+      "shift_tiles" : [
+        1,
+        -0.5
+      ],
+      "source" : "docs/images/超级工厂三档贴图/大型-16x16.png",
+      "source_crop_px" : [
+        45,
+        46,
+        1209,
+        1221
+      ],
+      "tiles" : [
+        16,
+        16
+      ]
+    }
+  ],
+  "factorio_version" : "2.1.24",
+  "format" : "RGBA8 PNG, straight alpha",
+  "pixels_per_tile" : 64,
+  "scale" : 0.5,
+  "view" : "south"
+}

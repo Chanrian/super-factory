@@ -1,0 +1,124 @@
+{
+  "factorio_version": "2.1.24",
+  "format": "RGBA8 PNG, straight alpha",
+  "pixels_per_tile": 64,
+  "scale": 0.5,
+  "view": "south",
+  "layers": [
+    "shadow",
+    "body"
+  ],
+  "assets": [
+    {
+      "name": "small",
+      "tiles": [
+        8,
+        8
+      ],
+      "body": "small.png",
+      "shadow": "small-shadow.png",
+      "canvas": [
+        768,
+        832
+      ],
+      "footprint_rect_px": [
+        64,
+        192,
+        576,
+        704
+      ],
+      "anchor_px": [
+        320,
+        448
+      ],
+      "shift_tiles": [
+        1,
+        -0.5
+      ],
+      "selection_box": [
+        [
+          -4.0,
+          -4.0
+        ],
+        [
+          4.0,
+          4.0
+        ]
+      ]
+    },
+    {
+      "name": "medium",
+      "tiles": [
+        12,
+        12
+      ],
+      "body": "medium.png",
+      "shadow": "medium-shadow.png",
+      "canvas": [
+        1024,
+        1088
+      ],
+      "footprint_rect_px": [
+        64,
+        192,
+        832,
+        960
+      ],
+      "anchor_px": [
+        448,
+        576
+      ],
+      "shift_tiles": [
+        1,
+        -0.5
+      ],
+      "selection_box": [
+        [
+          -6.0,
+          -6.0
+        ],
+        [
+          6.0,
+          6.0
+        ]
+      ]
+    },
+    {
+      "name": "large",
+      "tiles": [
+        16,
+        16
+      ],
+      "body": "large.png",
+      "shadow": "large-shadow.png",
+      "canvas": [
+        1280,
+        1344
+      ],
+      "footprint_rect_px": [
+        64,
+        192,
+        1088,
+        1216
+      ],
+      "anchor_px": [
+        576,
+        704
+      ],
+      "shift_tiles": [
+        1,
+        -0.5
+      ],
+      "selection_box": [
+        [
+          -8.0,
+          -8.0
+        ],
+        [
+          8.0,
+          8.0
+        ]
+      ]
+    }
+  ]
+}

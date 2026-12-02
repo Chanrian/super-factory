@@ -1,0 +1,75 @@
+---------------------------------------------------------------------------------------------------
+Version: 1.0.2
+Date: 2026-11-27
+  Features:
+    - Install physical modules directly from the factory details panel while in reach, with 2, 3, or 4 slots for small, medium, and large factories.
+    - Speed modules change per-batch throughput within the 60-second cycle, efficiency modules reduce power down to 20% of the scaled base power, and productivity modules boost only Factory Planner target outputs (excluding byproducts) with no speed penalty while keeping their energy cost.
+    - Module changes apply at the start of the next batch. Packed factories retain their installed modules, while new blueprint and clone placements start with empty slots.
+  Notes:
+    - Direct module slots require plans with complete line records and no Factory Planner beacons. Plans with modeled beacons retain their original equipment and rates.
+    - Factories upgraded from 1.0.1 start with empty module slots, and batches already in progress settle at their saved rates.
+---------------------------------------------------------------------------------------------------
+Version: 1.0.1
+Date: 2026-11-27
+  Bugfixes:
+    - Fixed a crash when placing a large factory ghost for a plan that needs more input slots than the ghost provides. Once built, the factory keeps the selected plan and expands its input inventory automatically.
+    - Fixed false missing-ingredient warnings that could stall production when a fractional solid ingredient requirement left a tiny rounding shortfall.
+    - Thanks to momift for reporting the ghost placement crash and the battery production stall.
+  Changes:
+    - Super Factory now applies the output multiplier first and then rounds each solid ingredient's per-batch requirement up to the next whole item. For example, if a Factory Planner plan calculates 12,000.25 batteries per batch, Super Factory now requires and consumes 12,001 batteries per batch.
+    - As a result, actual solid ingredient consumption may be higher than what Factory Planner displays, and existing factories may need extra ingredient supply. If that extra item pushes a requirement over a stack limit, the factory may also need an additional input slot.
+  Notes:
+    - Batches already in progress before updating will finish using their original ingredient amounts.
+    - Any prepaid solid ingredient balance from older saves can still be applied toward new batches (rounded up to whole items when first used).
+---------------------------------------------------------------------------------------------------
+Version: 1.0.0
+Date: 2026-11-26
+  Changes:
+    - Verify Factory Planner production refreshes before importing plans affected by recipe productivity. Reuse an existing version when recalculation confirms the same production contract.
+    - Add a confirmation for batches blocked by removed prototypes, preserving valid balances, delivered stock and production records.
+    - Add an English quick start and label the current and legacy pickup layouts.
+  Bugfixes:
+    - Preserve paid work when pausing or changing plans. Standard construction input no longer changes an existing factory binding.
+    - Apply the same beacon geometry checks to imports and saved plans.
+    - Keep player-owned logistic sections and account for active inserter whitelist and quality filters.
+    - Validate GUI action ownership and confirm the selected plan version before deletion.
+    - Recover isolated inlet fluid during disassembly and preserve fluid still connected to external pipes.
+  Optimizations:
+    - Bound the number of factories inspected in each startup pass and rotate blocked entries.
+    - Recheck only plans potentially affected by ordinary research events.
+---------------------------------------------------------------------------------------------------
+Version: 0.1.0
+Date: 2026-11-18
+  Features:
+    - Import solved mining-drill lines as simulated extraction, including mining fluid, fuel and mining productivity. Mining batches keep the imported rates across mining productivity research. Import a new plan version to use new rates.
+    - Pick the smallest factory with enough fluid ports and inventory space when importing from Factory Planner. The plan library shows the size needed for the imported output at 1×.
+    - Add a map setting for production machine requirements on imported plans. The multiplier is 1–5 and defaults to 2.
+    - Import stone and steel furnace lines with coal selected in Factory Planner. Coal settles with other batch inputs at the selected output multiplier.
+    - Import solved Factory Planner plans, share them across factories and manage their versions.
+    - Manage factories with search, status filters, map location, batch pause or resume, and batch unbinding or rebinding across pages.
+    - Set a positive integer output multiplier per factory. A single one-minute batch accounts for all equipment, inputs, outputs, power and pollution at that multiplier.
+    - New factories accept items along the west edge. Their entire east edge provides 8, 12 or 16 pickup tiles backed by one output inventory.
+    - New factories take fluid from the north and discharge it south. Small, medium and large factories have 4, 6 or 8 connections on each of the two edges.
+    - Retain factory configuration, progress and output stock through normal mining and rebuilding.
+    - Show a larger main product icon at the center of a bound factory in Alt mode, with short status text below it.
+  Changes:
+    - Show import settings and standard inventory requirements in the plan library.
+    - Report affected production prototypes and retain plans with matching verified conditions through configuration changes.
+    - Alt mode shows blue inlet arrows and orange outlet arrows on connection tiles, with fluid icons at assigned outlets. Holding a pipe highlights nearby connection tiles with IN and OUT labels.
+    - Filter the plan picker by name or #ID when binding or changing a single factory.
+    - Placed factories, packed items and tagged blueprints retain their original port layouts. The fluid ports panel reports inlet and outlet capacity and can locate each tile.
+    - Numbered fluid ports also accept regular and infinity pipes. Small supply networks can fill one batch in stages using the factory's internal fluid balance.
+    - Added Super Factory cover art and the upstream license.
+    - Updated the player guide for the current production rules and upgrade behavior.
+    - Stagger fresh starts of 1-minute factories automatically to spread batch completions.
+    - Process bulk rebinding and unbinding across multiple ticks to reduce lag spikes.
+    - Allow importing Factory Planner plans with Calculate emissions disabled. These plans emit zero pollution per batch.
+  Bugfixes:
+    - Use batch requirements and prepaid balances for solid input shortages.
+    - Keep the original pickup tiles and fluid connections when old factories are rebuilt.
+    - Fixed a crash when scripts move a factory within the same surface. Attached entities and the original output inventory move with it.
+    - Allow queued factories to start on a grid supplied only by a tertiary power source.
+  Notes:
+    - Requires Factorio 2.1.24 and Factory Planner 2.1.21 or newer. Space Age is optional.
+    - Existing enhanced and ten-minute batches finish with their saved costs, output and duration. Later batches run for one minute.
+    - Multiplayer synchronization and large mixed factories are still being tested.

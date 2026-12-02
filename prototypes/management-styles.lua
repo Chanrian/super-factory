@@ -1,0 +1,48 @@
+local styles=data.raw["gui-style"]["default"]
+
+styles.super_factory_management_row={
+  type="button_style",parent="list_box_item",font="default",height=56,minimal_width=0,
+  horizontal_align="left",padding=8,single_line=false,
+  default_font_color={0.92,0.92,0.88},hovered_font_color={0.1,0.1,0.1},
+  selected_font_color={1,0.8,0.4},selected_hovered_font_color={1,0.8,0.4},
+  selected_clicked_font_color={1,0.8,0.4},
+  selected_graphical_set={position={17,17},corner_size=8},
+  selected_hovered_graphical_set={position={17,17},corner_size=8},
+  selected_clicked_graphical_set={position={17,17},corner_size=8},
+}
+styles.super_factory_management_name={
+  type="button_style",parent="super_factory_management_row",
+  hovered_font_color={0.92,0.92,0.88},clicked_font_color={0.92,0.92,0.88},
+  hovered_graphical_set={position={17,17},corner_size=8},
+  clicked_graphical_set={position={17,17},corner_size=8},
+}
+styles.super_factory_management_icon={
+  type="button_style",parent="super_factory_management_row",width=40,
+  horizontal_align="center",padding=4,
+}
+styles.super_factory_management_rate={
+  type="button_style",parent="super_factory_management_row",width=86,
+  horizontal_align="right",font="default-semibold",
+}
+styles.super_factory_management_action={
+  type="button_style",parent="button",minimal_width=0,height=32,top_padding=4,bottom_padding=4,left_padding=10,right_padding=10,
+}
+styles.super_factory_management_green={
+  type="button_style",parent="green_button",minimal_width=0,height=32,top_padding=4,bottom_padding=4,left_padding=10,right_padding=10,
+}
+styles.super_factory_management_red={
+  type="button_style",parent="red_button",minimal_width=0,height=32,top_padding=4,bottom_padding=4,left_padding=10,right_padding=10,
+}
+styles.super_factory_panel_action={
+  type="button_style",parent="button",minimal_width=0,height=28,top_padding=2,bottom_padding=2,left_padding=8,right_padding=8,
+}
+styles.super_factory_panel_confirm={
+  type="button_style",parent="confirm_button",minimal_width=0,height=28,top_padding=2,bottom_padding=2,left_padding=10,right_padding=10,
+}
+styles.super_factory_panel_green={
+  type="button_style",parent="green_button",minimal_width=0,height=28,top_padding=2,bottom_padding=2,left_padding=8,right_padding=8,
+}
+styles.super_factory_panel_filter={
+  type="button_style",parent="button",minimal_width=0,height=26,font="default-semibold",
+  top_padding=2,bottom_padding=2,left_padding=8,right_padding=8,
+}
